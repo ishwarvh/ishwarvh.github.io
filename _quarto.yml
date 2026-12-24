@@ -1,7 +1,6 @@
 project:
   type: website
   output-dir: _site
-  resources: [images/mosaic.svg]
 website:
   title: "Ishwar V. Hosamani"
   site-url: https://ishwarvh.github.io

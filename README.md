@@ -19,6 +19,6 @@ This repository is public, so drafts can be read here too.
 
 - `index.qmd`: bio, papers, talks and awards
 - `custom.scss`, `light.scss`, `dark.scss`: colours and layout
-- `images/`: headshot, paper figures and banner pattern
+- `images/`: headshot, paper figures and utricle microscopy panels
 
 The earlier HugoBlox version is at the tag `hugoblox-version`.
