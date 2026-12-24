@@ -53,3 +53,7 @@ security:
   _merge: deep
 sitemap:
   _merge: deep
+
+# HOLDING PAGE: the site is currently just static/index.html.
+# Delete this setting and static/index.html to build the HugoBlox template pages again.
+disableKinds: [home, page, section, taxonomy, term, RSS, sitemap, robotsTXT, '404']
