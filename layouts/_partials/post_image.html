@@ -1,3 +1,0 @@
-{{ $i := .img }}
-{{ if eq $i.MediaType.SubType "gif" "svg" }}<img src="{{ $i.RelPermalink }}" alt="{{ .alt }}" loading="lazy">
-{{ else }}{{ if gt $i.Width 1400 }}{{ $i = $i.Resize "1400x webp q85" }}{{ else }}{{ $i = $i.Process "webp q88" }}{{ end }}<img src="{{ $i.RelPermalink }}" width="{{ $i.Width }}" height="{{ $i.Height }}" alt="{{ .alt }}" loading="lazy">{{ end }}

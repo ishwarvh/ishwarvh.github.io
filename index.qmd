@@ -1,0 +1,128 @@
+---
+title: "Ishwar V. Hosamani"
+subtitle: "Postdoctoral Scholar, Department of Otolaryngology, Stanford University"
+image: images/headshot.jpg
+about:
+  id: about
+  template: trestles
+  image-shape: round
+  image-width: 13em
+  image-alt: "Portrait of Ishwar V. Hosamani"
+  links:
+    - {icon: envelope, text: Email, href: "mailto:ishwarvh@stanford.edu"}
+    - {icon: github, text: GitHub, href: "https://github.com/ishwarvh"}
+    - {icon: linkedin, text: LinkedIn, href: "https://linkedin.com/in/ishwarhosamani"}
+    - {icon: person-badge, text: ORCID, href: "https://orcid.org/0000-0003-2187-8843"}
+    - {icon: mortarboard, text: Google Scholar, href: "https://scholar.google.com/citations?user=5-6e5IwAAAAJ&hl=en"}
+listing:
+  id: posts
+  contents: posts
+  type: default
+  sort: "date desc"
+  max-items: 3
+  fields: [date, title, description, image]
+  sort-ui: false
+  filter-ui: false
+---
+
+::: {#about}
+[I study how the inner ear develops and how its sensory hair cells can be regenerated or reprogrammed, using single-cell genomics in chicken and mouse.]{.lead-in}
+
+[Hair cell regeneration]{.pill} [Inner ear development]{.pill} [Cellular reprogramming]{.pill} [Single-cell genomics]{.pill}
+
+## Education
+
+**PhD, Molecular and Human Genetics**, 2017 – 2024\
+Baylor College of Medicine
+
+**MSc, Experimental Oncology**, 2009 – 2013\
+University of Alberta
+
+**BEng**, 2004 – 2008\
+R.V. College of Engineering, Bengaluru
+:::
+
+## What I'm working on {#now}
+
+::: {#posts}
+:::
+
+[All posts](blog.qmd)
+
+## Research articles {#papers}
+
+\* equal contribution
+
+::: {.paper}
+### [Transcriptomic comparison of avian auditory and vestibular sensory epithelia](https://doi.org/10.1016/j.isci.2025.113780) {#sato-2025}
+
+Sato MP\*, **Hosamani IV\***, Heller S, Kubota M (2025). *iScience* 28(11): 113780.
+
+[![](images/sato-2025.webp){fig-alt="Graphical abstract comparing hair cells of the chicken basilar papilla and utricle by single-cell RNA sequencing"}](https://doi.org/10.1016/j.isci.2025.113780)
+
+[Graphical abstract from the paper, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)]{.credit}
+:::
+
+::: {.paper}
+### [Expression of *Atoh1*, *Gfi1*, and *Pou4f3* in the mature cochlea reprograms nonsensory cells into hair cells](https://doi.org/10.1073/pnas.2304680121) {#mcgovern-2024}
+
+McGovern MM\*, **Hosamani IV\***, Niu Y, Nguyen KY, Zong C, Groves AK (2024). *PNAS* 121(5): e2304680121.
+
+[![](images/mcgovern-2024.webp){fig-alt="Mouse cochleae stained for Myosin VIIa, showing more hair cell-like cells at 5, 8 and 12 weeks of age after reprogramming"}](https://doi.org/10.1073/pnas.2304680121)
+
+[Figure 4 from the paper, [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)]{.credit}
+:::
+
+::: {.paper}
+### [Cellular reprogramming with ATOH1, GFI1, and POU4F3 implicate epigenetic changes and cell-cell signaling as obstacles to hair cell regeneration in mature mammals](https://doi.org/10.7554/eLife.79712) {#iyer-2022}
+
+Iyer AA, **Hosamani I**, Nguyen JD, Cai T, Singh S, McGovern MM, Beyer L, Zhang H, Jen HI, Yousaf R, Birol O, Sun JJ, Ray RS, Raphael Y, Segil N, Groves AK (2022). *eLife* 11: e79712.
+
+[![](images/iyer-2022.webp){fig-alt="Single-cell RNA sequencing of control and reprogrammed mouse cochlear cells at postnatal day 8, with cell clusters mapped onto a diagram of the cochlea"}](https://doi.org/10.7554/eLife.79712)
+
+[Figure 3 from the paper, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)]{.credit}
+:::
+
+::: {.paper}
+### [Randomized clinical trial: Combination antiretroviral therapy with tenofovir-emtricitabine and lopinavir-ritonavir in patients with primary biliary cholangitis](https://doi.org/10.3138/canlivj.2018-0020) {#lytvyak-2019}
+
+Lytvyak E, **Hosamani I**, Montano-Loza AJ, Saxinger L, Mason AL (2019). *Canadian Liver Journal* 2(1): 31–44.
+:::
+
+## Reviews {#reviews}
+
+::: {.paper}
+### [Anatomical and molecular insights into avian inner ear sensory hair cell regeneration](https://doi.org/10.1016/j.ydbio.2025.05.021) {#miranda-portillo-2025}
+
+Miranda Portillo LS, Huang AP, **Hosamani IV**, Sanchez CN, Heller S, Benkafadar N (2025). *Developmental Biology* 525: 13–25.
+
+[![](images/miranda-portillo-2025.webp){fig-alt="Illustrated anatomy of the chicken basilar papilla compared with the mammalian organ of Corti"}](https://doi.org/10.1016/j.ydbio.2025.05.021)
+
+[Figure 1 from the paper, [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)]{.credit}
+:::
+
+## Book chapter {#chapters}
+
+::: {.paper}
+### [Control of sensory cell differentiation in the inner ear by extracellular signals and transcriptional regulators](https://doi.org/10.1016/bs.ctdb.2025.03.002) {#nelson-2025}
+
+Nelson JC, **Hosamani IV**, Groves AK (2025). *Current Topics in Developmental Biology* 165: 1–44.
+
+[![](images/nelson-2025.webp){fig-alt="How gene expression and signaling divide the developing mouse cochlear duct into regions, including the organ of Corti"}](https://doi.org/10.1016/bs.ctdb.2025.03.002)
+
+[Figure 4 from the chapter, © 2025 Elsevier Inc.]{.credit}
+:::
+
+## Selected talks {#talks}
+
+- **Feb 2026.** Characterization of the transcriptomic response of avian utricular supporting cells to sisomicin-induced hair cell death. *ARO MidWinter Meeting, Puerto Rico*
+- **Oct 2023.** Can we restore hearing by reprogramming the cochlea? Invited tandem talk with Andrew K. Groves. *Stowers Research Conference on Stem Cells, Tissue Plasticity, and Regenerative Biology, Kansas City*
+- **Feb 2023.** Constitutively active BMP signaling in the developing cochlea induces a duplicate organ of Corti. *ARO MidWinter Meeting, Orlando*
+
+## Fellowships and awards {#awards}
+
+- **2025.** Dean's Postdoctoral Fellowship, Stanford University School of Medicine
+- **2023.** Travel Award, Association for Research in Otolaryngology MidWinter Meeting
+- **2013.** MITACS Accelerate Graduate Student Internship Award
+- **2013.** Graduate Student Travel Award, University of Alberta
+- **2013.** B.G. Heidecker Student Award, Experimental Oncology, University of Alberta

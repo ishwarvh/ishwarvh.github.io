@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: _site
+  resources: [images/mosaic.svg]
+website:
+  title: "Ishwar V. Hosamani"
+  site-url: https://ishwarvh.github.io
+  open-graph: true
+  image: images/headshot.jpg
+  description: "Ishwar V. Hosamani, Postdoctoral Scholar in Otolaryngology at Stanford University, studying inner ear development and hair cell regeneration."
+  favicon: images/icon.png
+  search: false
+  navbar:
+    right:
+      - {text: About, href: index.qmd}
+      - {text: Now, href: "index.qmd#now"}
+      - {text: Publications, href: "index.qmd#papers"}
+      - {text: Reviews, href: "index.qmd#reviews"}
+      - {text: Book chapter, href: "index.qmd#chapters"}
+      - {text: Talks, href: "index.qmd#talks"}
+      - {text: Awards, href: "index.qmd#awards"}
+  page-footer:
+    center: "© 2026 Ishwar V. Hosamani. Figures belong to their publications, under the licenses shown."
+format:
+  html:
+    theme:
+      light: [cosmo, light.scss, custom.scss]
+      dark: [darkly, dark.scss, custom.scss]
+    respect-user-color-scheme: true
+    toc: false
+    link-external-newwindow: true

@@ -1,0 +1,11 @@
+---
+title: What I'm working on
+aliases: [/blog/index.html]
+listing:
+  contents: posts
+  type: default
+  sort: "date desc"
+  fields: [date, title, description, image]
+  sort-ui: false
+  filter-ui: false
+---
