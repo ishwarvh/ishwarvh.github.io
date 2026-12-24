@@ -42,6 +42,15 @@ sections:
         exclude_featured: true
     design:
       view: citation
+  - block: collection
+    id: chapters
+    content:
+      title: Book chapter
+      count: 0
+      filters:
+        folders: [book-chapters]
+    design:
+      view: citation
   - block: markdown
     id: talks
     content:

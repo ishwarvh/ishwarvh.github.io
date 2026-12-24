@@ -10,7 +10,7 @@
     {{ if gt .Width 1400 }}{{ $img = .Resize "1400x webp q85" }}{{ else }}{{ $img = .Process "webp q88" }}{{ end }}
     <figure>
       <a href="{{ $url }}" target="_blank" rel="noopener"><img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $f.alt }}" loading="lazy"></a>
-      <figcaption>{{ $f.label }} from the paper, <a href="{{ $f.license_url }}" target="_blank" rel="noopener license">{{ $f.license }}</a></figcaption>
+      <figcaption>{{ $f.label }} from the {{ $f.source | default "paper" }}, {{ if $f.license_url }}<a href="{{ $f.license_url }}" target="_blank" rel="noopener license">{{ $f.license }}</a>{{ else }}{{ $f.license }}{{ end }}</figcaption>
     </figure>
   {{ end }}
 </article>

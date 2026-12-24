@@ -8,6 +8,9 @@ main:
   - name: Reviews
     url: /#reviews
     weight: 30
+  - name: Book chapter
+    url: /#chapters
+    weight: 35
   - name: Talks
     url: /#talks
     weight: 40
