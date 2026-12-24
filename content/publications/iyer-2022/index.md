@@ -7,10 +7,10 @@ doi: "10.7554/eLife.79712"
 publication_types: ["article-journal"]
 featured: true  # true = Research articles, false = Reviews
 figure:
-  label: "Figure 4"
+  label: "Figure 3"
   license: "CC BY 4.0"
   license_url: "https://creativecommons.org/licenses/by/4.0/"
-  alt: "Hair cells in the mouse cochlea after expression of Atoh1, Gfi1 and Pou4f3 in different combinations"
+  alt: "Single-cell RNA sequencing of control and reprogrammed mouse cochlear cells at postnatal day 8, with cell clusters mapped onto a diagram of the cochlea"
 # The title and figure link straight to the journal, so no separate page is built here.
 build:
   render: never
