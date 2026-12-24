@@ -22,6 +22,17 @@ sections:
         size: medium
         shape: circle
   - block: collection
+    id: now
+    content:
+      title: What I'm working on
+      count: 3
+      filters:
+        folders: [blog]
+      archive:
+        text: All posts
+    design:
+      view: post
+  - block: collection
     id: papers
     content:
       title: Research articles

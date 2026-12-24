@@ -1,0 +1,9 @@
+{{ define "main" }}
+<main class="post-page">
+  <a class="more" href="{{ "blog/" | relURL }}">All posts</a>
+  <h1>{{ .Title }}</h1>
+  <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+  {{ with .Resources.GetMatch "featured.*" }}<figure>{{ partial "post_image" (dict "img" . "alt" ($.Params.image_alt | default $.Title)) }}{{ with $.Params.image_caption }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}</figure>{{ end }}
+  <div class="prose prose-lg prose-slate dark:prose-invert max-w-none">{{ .Content }}</div>
+</main>
+{{ end }}
