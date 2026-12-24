@@ -33,7 +33,7 @@ footnotereturnlinkcontents: <sup>^</sup>
 ignoreFiles: [".ipynb_checkpoints$", "\\.Rmd$", "\\.Rmarkdown$", "_cache$"]
 disableAliases: true
 outputs:
-  home: [HTML, RSS, headers, redirects, backlinks]
+  home: [HTML]  # template default: [HTML, RSS, headers, redirects, backlinks]
   section: [HTML, RSS]
 imaging:
   resampleFilter: lanczos
@@ -54,6 +54,8 @@ security:
 sitemap:
   _merge: deep
 
-# HOLDING PAGE: the site is currently just static/index.html.
-# Delete this setting and static/index.html to build the HugoBlox template pages again.
-disableKinds: [home, page, section, taxonomy, term, RSS, sitemap, robotsTXT, '404']
+# HOLDING PAGE: the site is currently just layouts/index.html.
+# To build the HugoBlox template again, delete the two settings below, layouts/index.html and holding/,
+# and uncomment the imports in module.yaml.
+contentDir: holding
+disableKinds: [section, taxonomy, term, RSS, sitemap, robotsTXT, '404']

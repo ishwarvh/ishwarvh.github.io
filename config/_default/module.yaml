@@ -4,9 +4,10 @@
 ## Docs: https://gohugo.io/hugo-modules/
 ############################
 
-imports:
-  - path: github.com/HugoBlox/hugo-blox-builder/modules/blox-plugin-netlify
-  - path: github.com/HugoBlox/hugo-blox-builder/modules/blox-tailwind
+# (switched off while the holding page is up)
+#imports:
+#  - path: github.com/HugoBlox/hugo-blox-builder/modules/blox-plugin-netlify
+#  - path: github.com/HugoBlox/hugo-blox-builder/modules/blox-tailwind
 
 # Install any Hugo Blox within the `hugo-blox/blox/` folder
 mounts:
