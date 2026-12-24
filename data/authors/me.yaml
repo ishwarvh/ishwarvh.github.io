@@ -22,6 +22,9 @@ links:
   - icon: brands/linkedin
     url: https://linkedin.com/in/ishwarhosamani
     label: LinkedIn
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0003-2187-8843
+    label: ORCID
 interests:
   - Hair cell regeneration
   - Inner ear development
