@@ -28,10 +28,10 @@ listing:
 ```{=html}
 <figure class="utricle">
 <div class="panels">
-<div class="panel y"><div class="im"><img src="images/utricle-bundles.webp" width="1200" height="1200" alt="Hair bundles standing above the outlines of the surface cells"><span class="bar">20 µm</span></div><p><strong>Hair bundles</strong> F-actin</p></div>
+<div class="panel y"><div class="im"><img src="images/utricle-bundles.webp" width="1200" height="1200" alt="Hair bundles standing above the outlines of the surface cells"><span class="bar">20 µm</span></div><p><strong>Hair bundles</strong> Phalloidin</p></div>
 <div class="panel m"><div class="im"><img src="images/utricle-haircells.webp" width="1200" height="1200" alt="Hair cell bodies stained for Myosin 7a, with dark nuclei"></div><p><strong>Hair cells</strong> Myosin 7a</p></div>
 <div class="panel c"><div class="im"><img src="images/utricle-supporting.webp" width="1200" height="1200" alt="Densely packed supporting cell nuclei stained for Sox2"></div><p><strong>Supporting cells</strong> Sox2</p></div>
-<div class="panel mc"><div class="im"><img src="images/utricle-merge.webp" width="1200" height="1200" alt="Yellow hair bundles overlaid on magenta hair cell bodies, some with Sox2-positive nuclei in cyan"></div><p><strong>Merge</strong> F-actin + Myosin 7a + Sox2</p></div>
+<div class="panel mc"><div class="im"><img src="images/utricle-merge.webp" width="1200" height="1200" alt="Yellow hair bundles overlaid on magenta hair cell bodies, some with Sox2-positive nuclei in cyan"></div><p><strong>Merge</strong> Phalloidin + Myosin 7a + Sox2</p></div>
 </div>
 <figcaption>Chicken utricle seven days after hatching: one spot, imaged at different depths, from the hair bundles at the surface down to the supporting cells. The merge shows the hair bundles over the hair cell layer.</figcaption>
 </figure>
