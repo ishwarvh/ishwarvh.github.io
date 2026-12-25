@@ -1,17 +1,16 @@
 # ishwarvh.github.io
 
-Personal website, built with [Quarto](https://quarto.org). The source is on `main`; the published pages are on `gh-pages`.
+Personal website, built with [Quarto](https://quarto.org). Every push to `main` rebuilds and publishes the site through GitHub Actions (`.github/workflows/deploy.yml`).
 
 ## Add a post to "What I'm working on"
 
 1. Copy a folder in `posts/`, rename it, and edit `index.qmd` (title, date, description, text). Remove the `aliases:` line from the copy.
 2. Optional picture: put it in the folder and add `image: my-picture.png` at the top. Add it to the text too if you want it on the post's own page.
-3. Preview with `quarto preview`, then publish from this folder:
+3. Preview with `quarto preview`, then push:
 
        git add -A && git commit -m "New post" && git push
-       quarto publish gh-pages
 
-Changes made on GitHub do not go live until `quarto publish gh-pages` is run.
+The site updates a minute or two later. Edits made directly on GitHub go live the same way. If one does not show up, check the Actions tab.
 
 This repository is public, so drafts can be read here too.
 
