@@ -21,4 +21,6 @@ This repository is public, so drafts can be read here too.
 - `custom.scss`, `light.scss`, `dark.scss`: colours and layout
 - `images/`: headshot, paper figures and utricle microscopy panels
 
-The earlier HugoBlox version is at the tag `hugoblox-version`.
+## Deprecated: HugoBlox version
+
+This site is Quarto only. The earlier HugoBlox version is deprecated, no longer maintained, and not used by anything here. It is kept for reference at the tag `hugoblox-deprecated`.
